@@ -1,0 +1,585 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+
+}
+
+:root {
+  --color-bg-light: #f3f2ee;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-bg-alt: #f4f3ef;
+  --color-gray-light: #b5b5b5;
+  --color-gray-dark: #7c7c7c;
+  --color-accent: #ff6b00;
+}
+
+section  {
+    background-color: var(--color-bg-light);
+    height: 100vh;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    width: 100%;
+    position: sticky;
+    position: fixed;
+    box-shadow: 0 0 4px black;
+    padding-bottom: 10px;
+    z-index: 1000;
+}
+
+header .navbar {
+    text-align: center;
+   margin-left: 20%;
+}
+
+header .navbar a {
+    margin-right: 15px;
+    font-size: 16px;
+    color: #000000;
+    transition: 0.3s ease;
+}
+
+header .navbar a:hover {
+    border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 15px;
+}
+ 
+header .navbar .pin {
+        border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 15px;
+}
+
+header .list {
+    margin-left:15%;
+}
+
+
+header .list a {
+    font-size: 1.4rem;
+    color: var(--color-accent);
+    transition: 0.3s;
+}
+header .list a:hover {
+    color: black;
+}
+
+
+header .logo span {
+    color: var(--color-accent);
+    border: none;
+}
+
+.home-page img{
+    width: 340px;
+    height: auto;
+    position: absolute;
+    right: 8%;
+    top: 30%;
+    border-radius: 50%;
+    border: 4px solid var(--color-accent);
+    box-shadow: 0 0 20px var(--color-accent);
+    transition: 0.3s;
+    z-index: 0;
+}
+
+.home-page {
+    padding-top: 250px;
+    margin-left: 12%;
+}
+
+.home-page img:hover {
+    box-shadow: none;
+}
+
+.home-page .contect p {
+    margin-bottom: 10px;
+    width: 500px;
+    color: var(--color-gray-dark);
+}
+
+.home-page .contect p i {
+    color: var(--color-accent);
+}
+
+.home-page .contect h1 {
+    font-size: 2.7rem;
+    margin-bottom: 20px;
+}
+
+.home-page .contect .links {
+        margin-top: 50px;
+        display: flex;
+        align-items: center;
+        
+}
+
+.home-page .contect .links a{
+    background-color: var(--color-accent);
+    border: 1px solid var(--color-accent);
+    padding: 12px 25px;
+    border-radius: 3px;
+    color: white;
+    margin-right: 10px;
+    transition: 0.5s ease;
+}
+
+.home-page .contect .links a:hover {
+    background-color: #f3f2ee;
+    background: none;
+    color: #000;
+}
+
+.home-page .contect .links a i {
+    margin-left: 8px;
+}
+
+.home-page .contect .links .color {
+    background: none;
+    color: #000000;
+    border: none;
+}
+
+@media (max-width:600px) {
+    header {
+           z-index: 99;
+    }
+    section  {
+    background-color: var(--color-bg-light);
+    height: auto;
+}
+    header .navbar a{
+    display: none;
+}
+header .list {
+    margin-left:25%;
+}
+.home-page img{
+    width: 240px;
+    height: auto;
+    position: absolute;
+    left:25%;
+    top: 15%;
+    border-radius: 50%;
+    border: 4px solid var(--color-accent);
+    box-shadow: 0 0 20px var(--color-accent);
+    transition: 0.3s;
+    z-index: 0;
+}
+.home-page {
+    padding-top: 90%;
+    margin-left: 10%;
+}
+.home-page .contect p {
+    margin-bottom: 10px;
+    width: 90%;
+    color: var(--color-gray-dark);
+    text-align: justify;
+}
+.home-page .contect h1 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+}
+
+.cadr {
+    position: absolute;
+    background-color: #000000;
+    width: 80%;
+    margin-left: 10%;
+    border-radius: 8px;
+    height: 20%;
+    display: flex;
+}
+
+.cadr h1,p {
+    color: white;
+}
+
+.cadr .text {
+    margin-left: 17%;
+    margin-top: 2%;
+}
+
+.cadr .text span {
+    color: var(--color-accent);
+}
+
+.content img {
+    width: 300px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 30px var(--color-accent);
+    border: 4px solid var(--color-accent);
+}
+
+.content {
+    position: relative;
+    top: 35%;
+    margin-left: 10%;
+}
+
+.content .text {
+    margin-left: 35%;
+    position: absolute;
+    top: 10%;
+}
+
+.content .text h2 {
+    font-size: 1.7rem;
+}
+
+.content .text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.content .text h1 span {
+    color: var(--color-accent);
+}
+
+.content .text p {
+    width: 70%;
+    color: #000;
+    margin-bottom: 10%;
+}
+
+.content .text a {
+    background-color: var(--color-accent);
+    padding: 12px 25px;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid var(--color-accent);
+    transition: 0.3s;
+}
+
+.content .text i {
+    margin-left: 10px;
+}
+
+.content .text a:hover {
+    background: none;
+    color: #000;
+}
+
+@media (max-width:600px) {
+    .about  {
+        background-color: var(--color-bg-alt);
+    height: 160vh;
+}
+    .cadr {
+    position: absolute;
+    background-color: #000000;
+    width: 80%;
+    margin-left: 10%;
+    border-radius: 8px;
+    height: 36%;
+    margin-top: 20%;
+    display: block;
+}
+.content img {
+    width: 250px;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 30px var(--color-accent);
+    border: 4px solid var(--color-accent);
+    margin-top: 10%;
+    margin-left: 15%;
+}
+.content .text {
+    margin-left: 5%;
+    position: absolute;
+    top: 120%;
+}
+.content .text h1 {
+    font-size: 2.3rem;
+    margin-bottom: 30px;
+}
+
+.content .text p {
+    width: 93%;
+    color: #000;
+    margin-bottom: 10%;
+    text-align: justify;
+}
+}
+
+.services {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: var(--color-bg-alt);
+  height: 70vh;
+}
+
+.services h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.services h2 span {
+  color:var(--color-accent);
+  border-bottom: 3px solid red;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  background: #f8f5f5;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 6px var(--color-accent);
+}
+
+.service-card img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+@media (max-width: 992px) {
+  .services-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 عناصر في الشاشات المتوسطة */
+  }
+}
+
+@media (max-width: 992px) {
+  .services-container {
+    grid-template-columns: repeat(2, 1fr); /* 2 عناصر في الشاشات المتوسطة */
+  }
+}
+
+@media (max-width: 686px) {
+  .services-container {
+    grid-template-columns: 1fr; /* عنصر واحد في الشاشات الصغيرة */
+  }
+}
+
+.Projects {
+    display: grid;
+  text-align: center;
+  padding: 50px 20px;
+  background-color: var(--color-bg-alt);
+  height: 70vh;
+}
+.Projects h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 1.9rem;
+}
+.Projects h2 span {
+    color: var(--color-accent);
+    border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 8px;
+}
+.Projects .Projects-container {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.Projects .Projects-container .Projects-card {
+  background: #f8f5f5;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Projects .Projects-container .Projects-card img {
+    width: 100%;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.Projects .Projects-container .Projects-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+}
+
+
+.Projects .Projects-container .Projects-card p {
+    color: black;
+    margin-bottom: 15px;
+}
+
+.Projects .Projects-container .Projects-card h4 {
+    color: blue;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.Projects .Projects-container .Projects-card a {
+    background-color: var(--color-accent);
+    padding: 8px 15px;
+    color: white;
+    border-radius: 4px;
+    border: 1px solid var(--color-accent);
+    margin-bottom: 20px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.Projects .Projects-container .Projects-card i {
+    margin-left: 8px;
+}
+
+.Projects .Projects-container .Projects-card a:hover {
+    background:none ;
+    color: #000;
+}
+
+.Projects-card:hover {
+  transform: translateY(-5px);
+}
+
+@media (max-width: 992px) {
+    .Projects {
+        margin-top: 100%;
+    }
+.Projects .Projects-container {
+    grid-template-columns: repeat(1, 1fr); /* 2 عناصر في الشاشات المتوسطة */
+  }
+}
+
+@media (max-width: 992px) {
+  .Projects-container {
+    grid-template-columns: repeat(1, 1fr); /* 2 عناصر في الشاشات المتوسطة */
+  }
+}
+
+@media (max-width: 686px) {
+  .Projects-container {
+    grid-template-columns: 1fr; /* عنصر واحد في الشاشات الصغيرة */
+  }
+}
+
+.contact-page {
+    position: static;
+    padding-top: 5%;
+}
+
+.contact-page h2 {
+    text-align: center;
+    font-size: 2.1rem;
+}
+
+section h2 span {
+    color: var(--color-accent);
+    border-bottom: 3px solid var(--color-accent);
+    padding-bottom: 5px;
+}
+
+.text-contact {
+    position: static;
+    padding-top: 10%;
+    margin-left: 10%;
+}
+
+.text-contact h5 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.text-contact p {
+    margin-bottom: 20px;
+    color: black;
+    font-weight: 400;
+    padding-left:50px ;
+}
+
+.text-contact h5 i {
+    margin-right: 20px;
+    color: var(--color-accent);
+}
+
+.text-contact .inputs {
+    display: grid;
+    width: 40%;
+    position: absolute;
+    right: 10%;
+    margin-top: -24%;
+}
+
+.text-contact .inputs input{
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--color-accent);
+}
+
+.text-contact .inputs textarea {
+    border: 1px solid var(--color-accent);
+    border-radius: 8px;
+    padding: 12px 12px;
+       resize: vertical;
+}
+
+.text-contact .inputs textarea::placeholder {
+   font-size: 14px;
+   position: relative;
+   margin: 10px;
+   resize: horizontal;
+}
+.text-contact .inputs a {
+    width: 100%;
+    background-color: var(--color-accent);
+    margin-top: 40px;
+    text-align: center;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    color: white;
+    font-weight: 200;
+    padding: 8px 0;
+    border: 1px solid var(--color-accent);
+    transition: 0.3s;
+}
+
+.text-contact .inputs a:hover {
+    background: none;
+    color: #000;
+}
+
+@media (max-width:600px) {
+    .contact-page {
+    position: static;
+    padding-top: 330%;
+    height: 130vh;
+}
+.text-contact .inputs {
+    display: grid;
+    width: 85%;
+    position: absolute;
+    left: 10%;
+    margin-top: 10%;
+}
+}
